@@ -1,0 +1,6 @@
+
+## mmparko: total defs=82 maxId=88
+  C:/Users/lbxp/dsh-purge-mmparko/lib/core.js: 82
+
+## mine: total defs=86 maxId=93
+  C:/Users/lbxp/dsh-purge-patched/lib/core.js: 86

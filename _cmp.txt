@@ -1,0 +1,13 @@
+mmparko file bytes: 323295 patch defs: 82 max id: 88
+mine    file bytes: 366106 patch defs: 86 max id: 93
+
+--- only in mmparko (0) ---
+
+--- only in mine (4) ---
+#92 DESKTOP_HOST_EXIT_TRACE
+#93 DESKTOP_MAIN_EXIT_TRACE
+#89 SANDBOX_POLICY_BRAND_NEUTRAL
+#90 SKILL_BADGE_DESCRIPTION_NEUTRAL
+
+--- same id, different name (1) ---
+#86 theirs=SESSION_STEER_ALWAYS_FOLLOWUP | mine=SESSION_QUEUE_STEER_INTERRUPT

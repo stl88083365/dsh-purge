@@ -1,0 +1,14 @@
+mmparko: count=82 max=88 gaps=[20,27,41,44,79,81] dupes=0
+mine: count=86 max=93 gaps=[20,27,41,44,79,81,91] dupes=0
+
+screenshots.json:
+[
+  "docs/preview/dock-clean.png",
+  "docs/preview/dock-auth.png",
+  "docs/preview/dock-drill.png",
+  "docs/preview/settings.png",
+  "docs/preview/rules.png",
+  "docs/preview/own-servers.png",
+  "docs/preview/own-servers-en.png"
+]
+

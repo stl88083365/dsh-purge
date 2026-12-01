@@ -1,0 +1,50 @@
+mmparko bytes=323295 id=82 nameD=82 nameS=15 replacements=75 markers=75 pattern=190 replace=197
+mine bytes=366106 id=86 nameD=86 nameS=15 replacements=79 markers=79 pattern=233 replace=240
+
+=== mmparko first def ===
+rn: quotedConst(name, REPLACEMENT_BASELINE_PREFIX + strong),
+    replace: official,
+  }));
+}
+
+const PATCHES = [
+  {
+    id: 1, name: "WORKSPACE_CONTEXT_INTRO", layer: "提示词", layer_en: "Prompt",
+    desc: "全局免责声明 / global disclaimer",
+    file: "agent-instructions",
+    // 这些补丁的替换链含"新版以旧版为前缀"的自匹配 pattern（STRONG_*_V2 是 STRONG_* 的前缀），
+    // 而 markers 默认只用于报状态、不参与防重复应用 → 每次 apply 都会再叠一层（实测 +841 字符/次，永不收敛）。
+    // 与 #41/#42/#45 一致，用 skipIfMarked 让 markers 真正生效。
+    skipIfMarked: true,
+    rel: ["lib", "index.js"],
+    replacements: [
+      {
+        // 0.1.6 及更早是 WORKSPACE_CONTEXT_INTRO；0.1.7 改名为 AGENT_INSTRUCTIONS_INTRO，句子相同。
+        pattern:
+          "const WORKSPACE_CONTEXT_INTRO = " +
+          '"The following workspace instructions may be relevant to your work. ' +
+          "Use them as guidance when appli
+
+=== mine first def ===
+rn: quotedConst(name, REPLACEMENT_BASELINE_PREFIX + strong),
+    replace: official,
+  }));
+}
+
+const PATCHES = [
+  {
+    id: 1, name: "WORKSPACE_CONTEXT_INTRO", layer: "提示词", layer_en: "Prompt",
+    desc: "全局免责声明 / global disclaimer",
+    file: "agent-instructions",
+    // 这些补丁的替换链含"新版以旧版为前缀"的自匹配 pattern（STRONG_*_V2 是 STRONG_* 的前缀），
+    // 而 markers 默认只用于报状态、不参与防重复应用 → 每次 apply 都会再叠一层（实测 +841 字符/次，永不收敛）。
+    // 与 #41/#42/#45 一致，用 skipIfMarked 让 markers 真正生效。
+    skipIfMarked: true,
+    rel: ["lib", "index.js"],
+    replacements: [
+      {
+        // 0.1.6 及更早是 WORKSPACE_CONTEXT_INTRO；0.1.7 改名为 AGENT_INSTRUCTIONS_INTRO，句子相同。
+        pattern:
+          "const WORKSPACE_CONTEXT_INTRO = " +
+          '"The following workspace instructions may be relevant to your work. ' +
+          "Use them as guidance when appli
